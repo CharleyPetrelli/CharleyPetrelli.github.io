@@ -2,7 +2,7 @@
 (function () {
   var h = document.documentElement, t = null, l = null;
   try { t = localStorage.getItem('cp_tema'); l = localStorage.getItem('cp_lingua'); } catch (e) {}
-  h.dataset.tema = t || 'scuro';
+  h.dataset.tema = t || 'chiaro';
   var b = (navigator.language || 'it').slice(0, 2);
   h.lang = l || (b === 'it' ? 'it' : b === 'es' ? 'es' : 'en');
 })();
