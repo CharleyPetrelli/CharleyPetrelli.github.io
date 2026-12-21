@@ -36,6 +36,13 @@ h3{font-size:18px;margin:0 0 6px}
 section{padding:36px 0;border-top:1px solid var(--bordo)}
 .griglia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .scheda{background:var(--sup);border:1px solid var(--bordo);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.anteprima{display:block;border-radius:8px;overflow:hidden;border:1px solid var(--bordo);aspect-ratio:16/10;background:var(--sfondo)}
+.anteprima img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .3s}
+.anteprima:hover img{transform:scale(1.02)}
+.anteprima.grande{margin-bottom:18px;aspect-ratio:16/7}
+.risultato{display:flex;align-items:baseline;gap:12px;margin:4px 0 2px}
+.risultato b{font-size:34px;letter-spacing:-.8px;color:var(--acc);white-space:nowrap}
+.risultato span{color:var(--t2);font-size:14px;line-height:1.4}
 .scheda p{margin:0;color:var(--t2);font-size:15px}
 .etichette{display:flex;gap:6px;flex-wrap:wrap}
 .etichetta{font-size:12px;font-weight:600;color:var(--acc);background:var(--acc-bg);border-radius:12px;padding:3px 10px}
